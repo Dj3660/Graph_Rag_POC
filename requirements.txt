@@ -1,0 +1,7 @@
+langgraph
+langchain-openai
+langchain-community
+networkx
+python-dotenv
+pyvis
+matplotlib

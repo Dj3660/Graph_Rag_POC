@@ -1,0 +1,76 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Model files
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.safetensors
+
+# Vector DB / embeddings
+faiss_index/
+chroma_db/
+vectorstore/
+*.faiss
+
+# Data files (optional)
+data/
+datasets/
+
+# Temporary files
+temp/
+tmp/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# SQLite DB
+*.db
+*.sqlite3
+
+# Node modules (if frontend exists)
+node_modules/
+
+# Mac/Linux hidden files
+.*~
